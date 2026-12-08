@@ -13,18 +13,20 @@ let debtToIncomeRatio = 35.0;
 if(creditScore > 750){
     console.log(`Mr.${customerName} Your Loan is Approved!!!`);
 }else if(creditScore < 750 || creditScore > 650 ){
-    console.log("Credit Score checks are passed");
+    console.log(`Credit Score:${creditScore} value passed the evaluation criteria`);
     console.log("Additional Checks to be verified");
     console.log("********************************");
           if(income >= 50000){
-            console.log("Income checks are passed");
+            console.log(`Income:${income} value passed the evaluation criteria`);
             console.log("Employment Status to be verified");
             console.log("********************************");
                 if(isEmployed){
+                    console.log(`Employment status:${isEmployed} passed the evaluation criteria`);
                     console.log("Debt-to-income ratio to be verified");
                     console.log("********************************");
                       if(debtToIncomeRatio < 40.0){
-                        console.log("Loan Approved!!!");
+                        console.log(`Debt-to-income ratio:${debtToIncomeRatio} value passed the evaluation criteria`);
+                        console.log(`Mr.${customerName} Your Loan is Approved!!!`);
                         console.log("Credit Score checks are passed");
                         console.log("Income checks are passed");
                         console.log("Employment Status checks are passed");
